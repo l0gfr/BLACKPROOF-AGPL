@@ -1496,7 +1496,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ## Packages
 
 - css-select@6.0.0 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/css-select.git
-- css-what@7.0.0 — BSD-2-Clause — Felix Böhm <me@feedic.com> (http://feedic.com) — https://github.com/fb55/css-what
+- css-what@8.1.0 — BSD-2-Clause — Felix Böhm <me@feedic.com> (http://feedic.com) — https://github.com/fb55/css-what
 - domelementtype@2.3.0 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/domelementtype.git
 - domhandler@5.0.3 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/domhandler.git
 - domutils@3.2.2 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/domutils.git
