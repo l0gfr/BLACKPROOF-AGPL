@@ -14,9 +14,13 @@ const bundledSource = readFileSync(join(dirname(vitePackage), "dist/node/chunks/
 // Evaluate only controlled bundled leaf modules. No filesystem, editor
 // detection, child process, network or actual Windows command is available.
 function leaf(file, platform = "linux", wsl = false) {
-  const region = bundledSource.split("//#region ").find(part => part.split("\n", 1)[0].endsWith(`/node_modules/launch-editor/${file}`));
-  assert.ok(region, `Missing bundled launch-editor leaf: ${file}`);
-  const code = region.slice(region.indexOf("\n") + 1).split("//#endregion", 1)[0];
+  // Vite 8.3.7 uses plain source comments instead of #region markers.
+  const escaped = file.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const region = new RegExp(String.raw`^//(?:#region)? [^\r\n]*/node_modules/launch-editor/${escaped}\r?\n(var require_[\w$]+ = [^\r\n]*__commonJSMin\([^\r\n]*\r?\n[\s\S]*?^\}\)\);)`, "gm");
+  const matches = [...bundledSource.matchAll(region)];
+  assert.equal(matches.length, 1, `Expected one bundled launch-editor leaf: ${file}`);
+  const code = matches[0][1];
+  assert.ok(code.length < 16_000 && !/child_process|childProcess|currentChildProcess|guessEditor/.test(code));
   const name = code.match(/^var (require_[\w$]+) =/m)?.[1];
   assert.ok(name);
   const paths = platform === "win32" ? win32 : posix;
@@ -40,7 +44,7 @@ function leaf(file, platform = "linux", wsl = false) {
   }, { timeout: 1000 });
 }
 
-test("root, Astro, Svelte integration and Vitest use the patched Vite consumer", () => {
+test("root, Astro, Svelte integration and Vitest use patched Vite and Rolldown (GHSA-p4f5-76q4-ffq7)", () => {
   for (const require of [
     rootRequire,
     createRequire(webRequire.resolve("astro/package.json")),
@@ -49,8 +53,10 @@ test("root, Astro, Svelte integration and Vitest use the patched Vite consumer",
   ]) {
     const resolved = require.resolve("vite/package.json");
     assert.equal(resolved, vitePackage);
-    assert.equal(JSON.parse(readFileSync(resolved, "utf8")).version, "8.3.5");
+    assert.equal(JSON.parse(readFileSync(resolved, "utf8")).version, "8.3.7");
   }
+  const rolldownPackage = createRequire(vitePackage).resolve("rolldown/package.json");
+  assert.equal(JSON.parse(readFileSync(rolldownPackage, "utf8")).version, "1.2.19");
 });
 
 test("bundled editor parsing resolves Windows paths after position removal (GHSA-587h-7wmj-h5pm)", () => {
