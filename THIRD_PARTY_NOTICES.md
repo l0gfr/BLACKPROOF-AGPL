@@ -525,7 +525,7 @@ SOFTWARE.
 
 ## Packages
 
-- @oxc-project/types@0.154.0 — MIT — Boshen and oxc contributors — https://oxc.rs
+- @oxc-project/types@0.156.0 — MIT — Boshen and oxc contributors — https://oxc.rs
 - @oxc-project/types@0.158.0 — MIT — Boshen and oxc contributors — https://oxc.rs
 
 ```text
@@ -4201,7 +4201,7 @@ THE SOFTWARE.
 
 ## Packages
 
-- nanoid@3.3.18 — MIT — Andrey Sitnik <andrey@sitnik.ru> — not declared
+- nanoid@3.3.20 — MIT — Andrey Sitnik <andrey@sitnik.ru> — not declared
 
 ```text
 --- LICENSE ---
@@ -4697,7 +4697,7 @@ THE SOFTWARE.
 
 ## Packages
 
-- postcss@8.5.26 — MIT — Andrey Sitnik <andrey@sitnik.es> — https://postcss.org/
+- postcss@8.5.32 — MIT — Andrey Sitnik <andrey@sitnik.es> — https://postcss.org/
 
 ```text
 --- LICENSE ---
@@ -5013,7 +5013,7 @@ THE SOFTWARE.
 
 ## Packages
 
-- rolldown@1.2.14 — MIT — not declared — https://rolldown.rs/
+- rolldown@1.2.19 — MIT — not declared — https://rolldown.rs/
 - rolldown@1.3.2 — MIT — not declared — https://rolldown.rs/
 
 ```text
@@ -5797,7 +5797,7 @@ SOFTWARE.
 
 ## Packages
 
-- vite@8.3.5 — MIT — Evan You — https://vite.dev
+- vite@8.3.7 — MIT — Evan You — https://vite.dev
 
 ```text
 --- LICENSE.md ---
