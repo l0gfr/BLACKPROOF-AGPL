@@ -1140,6 +1140,27 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## Packages
 
+- boolbase@2.0.0 — ISC — Felix Boehm <me@feedic.com> — https://github.com/fb55/boolbase
+
+```text
+--- LICENSE ---
+Copyright (c) 2014-2015, Felix Boehm <me@feedic.com>
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+```
+
+## Packages
+
 - chokidar@5.0.0 — MIT — Paul Miller (https://paulmillr.com) — https://github.com/paulmillr/chokidar
 
 ```text
@@ -1495,13 +1516,13 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## Packages
 
-- css-select@6.0.0 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/css-select.git
+- css-select@7.0.0 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/css-select.git
 - css-what@8.1.0 — BSD-2-Clause — Felix Böhm <me@feedic.com> (http://feedic.com) — https://github.com/fb55/css-what
-- domelementtype@2.3.0 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/domelementtype.git
-- domhandler@5.0.3 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/domhandler.git
-- domutils@3.2.2 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/domutils.git
-- entities@4.5.0 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/entities.git
-- nth-check@2.1.1 — BSD-2-Clause — Felix Boehm <me@feedic.com> — https://github.com/fb55/nth-check
+- domelementtype@3.0.0 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/domelementtype.git
+- domhandler@6.0.1 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/domhandler.git
+- domutils@4.1.2 — BSD-2-Clause — Felix Boehm <me@feedic.com> — git://github.com/fb55/domutils.git
+- entities@9.0.0 — BSD-2-Clause — Felix Boehm <me@feedic.com> — https://github.com/fb55/entities.git
+- nth-check@3.0.1 — BSD-2-Clause — Felix Boehm <me@feedic.com> — https://github.com/fb55/nth-check
 
 ```text
 --- LICENSE ---
@@ -2243,21 +2264,17 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ## Packages
 
-- dom-serializer@2.0.0 — MIT — Felix Boehm <me@feedic.com> — git://github.com/cheeriojs/dom-serializer.git
+- dom-serializer@3.2.0 — MIT — Felix Boehm <me@feedic.com> — https://github.com/cheeriojs/dom-serializer.git
 
 ```text
 --- LICENSE ---
-License
+Copyright © 2022 The Cheerio contributors
 
-(The MIT License)
-
-Copyright (c) 2014 The cheeriojs contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
-THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
 ## Packages
@@ -8053,7 +8070,6 @@ SOFTWARE.
 ## Packages without an installed notice file
 
 - am-i-vibing@0.5.0 — declared license: MIT — https://github.com/ascorbic/am-i-vibing
-- boolbase@1.0.0 — declared license: ISC — https://github.com/fb55/boolbase
 - is-reference@3.0.3 — declared license: MIT — https://github.com/Rich-Harris/is-reference#readme
 - isarray@1.0.0 — declared license: MIT — https://github.com/juliangruber/isarray
 - locate-character@3.0.0 — declared license: MIT — https://gitlab.com/Rich-Harris/locate-character#README

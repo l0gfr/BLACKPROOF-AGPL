@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
+import { dirname, join } from "node:path";
 import test from "node:test";
 
 const mcp = createRequire(new URL("../packages/mcp/package.json", import.meta.url));
@@ -47,6 +49,13 @@ for (const [name, load] of [["svgo", svgo], ["css-select", select]]) {
     assert.equal(stringify(parse(selector)), selector);
   });
 }
+
+test("Astro's SVG optimizer resolves patched domutils through css-select", () => {
+  const entry = select.resolve("domutils");
+  const { version } = JSON.parse(readFileSync(join(dirname(entry), "../package.json"), "utf8"));
+  const [major, minor] = version.split(".").map(Number);
+  assert.ok(major > 4 || (major === 4 && minor >= 1), `Unexpected domutils version: ${version}`);
+});
 
 test("Astro's SVG optimizer still matches style selectors and preserves the fill", () => {
   const { optimize } = astro("svgo");
