@@ -1,0 +1,31 @@
+name: Cap Actions artifacts
+
+on:
+  workflow_run:
+    workflows: ["BLACKPROOF CI", "BLACKPROOF production artifact"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  retain-artifacts:
+    if: github.repository == 'l0gfr/BLACKPROOF-AGPL' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-slim
+    timeout-minutes: 4
+    concurrency:
+      group: actions-artifact-retention
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+      - run: python3 -I -B .github/scripts/test_artifact_retention.py
+      - name: Retain the newest archives and protected releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I -B .github/scripts/prune-actions-artifacts.py --apply
